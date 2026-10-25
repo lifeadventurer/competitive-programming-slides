@@ -19,13 +19,13 @@ techniques.
 - [Graph Basics](basic_graph/)
 - [Disjoint Set Union](dsu/)
 - [Tree Algorithms](tree_algorithms/)
-- [Directed Acyclic Graphs](dag/)
-- [Minimum Spanning Trees](mst/)
-- [Shortest Path Algorithms](shortest_path/)
 - [Lowest Common Ancestor and Binary Lifting](lca/)
 - [Centroid Decomposition](centroid/)
 - [Heavy-Light Decomposition](hld/)
-- [Tree Rerooting](rerooting/)
+- [Rerooting Dynamic Programming](rerooting/)
+- [Directed Acyclic Graphs](dag/)
+- [Minimum Spanning Trees](mst/)
+- [Shortest Path Algorithms](shortest_path/)
 - [Advanced Range Data Structures](adv_ds/)
 
 Each topic may include both presentation slides and a handout version.
