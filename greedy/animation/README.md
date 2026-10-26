@@ -18,6 +18,16 @@ fixed while the first movie is replaced. The inequality
 `f(g) <= f(A) <= s(B)` explains why the suffix still fits. Two further exchanges
 show how the same argument repeats. Touching endpoints are allowed.
 
+## Lecture sequence
+
+The presentation introduces Movie Festival, walks through the timeline, then
+links to this clip. The handout includes a static trace and three proof states:
+compare, exchange, and repeat. Both use the same movie labels and times as the
+animation.
+
+Keep this `animation/` directory beside `greedy.pdf` when copying lecture
+materials so the relative video link continues to work.
+
 ## Files
 
 - `greedy_exchange.mp4`: final silent 1080p, 30 fps video.
