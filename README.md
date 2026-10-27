@@ -30,7 +30,8 @@ techniques.
 
 Each topic may include both presentation slides and a handout version.
 The greedy lecture also includes a [silent exchange-argument animation](greedy/animation/)
-with its Manim source.
+with its Manim source, a [presenter cue sheet](greedy/presenter-cues.md), and an
+[offline presenter pack](greedy/greedy-presenter-pack.zip).
 
 ## Usage
 
