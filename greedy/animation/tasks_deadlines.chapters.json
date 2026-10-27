@@ -1,0 +1,262 @@
+{
+  "duration": 84.567,
+  "audio": false,
+  "style": "Black; Computer Modern; classic BLUE_C, YELLOW, GREEN_C",
+  "tasks": [
+    {
+      "name": "A",
+      "deadline": 3,
+      "reward": 40
+    },
+    {
+      "name": "B",
+      "deadline": 3,
+      "reward": 30
+    },
+    {
+      "name": "C",
+      "deadline": 2,
+      "reward": 70
+    },
+    {
+      "name": "D",
+      "deadline": 1,
+      "reward": 10
+    }
+  ],
+  "chapters": [
+    {
+      "name": "setup",
+      "time": 10.2
+    },
+    {
+      "name": "day_3_pool",
+      "time": 13.0,
+      "available": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "name": "day_3_filled",
+      "time": 21.9,
+      "task": "A",
+      "total": 40
+    },
+    {
+      "name": "day_2_pool",
+      "time": 26.9,
+      "available": [
+        "C",
+        "B"
+      ]
+    },
+    {
+      "name": "day_2_filled",
+      "time": 34.1,
+      "task": "C",
+      "total": 110
+    },
+    {
+      "name": "day_1_pool",
+      "time": 40.1,
+      "available": [
+        "B",
+        "D"
+      ]
+    },
+    {
+      "name": "schedule_complete",
+      "time": 47.7,
+      "schedule": {
+        "1": "B",
+        "2": "C",
+        "3": "A"
+      },
+      "total": 140
+    },
+    {
+      "name": "exchange_before",
+      "time": 56.7,
+      "schedule": {
+        "1": "A",
+        "2": "C",
+        "3": "B"
+      },
+      "total": 140
+    },
+    {
+      "name": "exchange_after",
+      "time": 63.867,
+      "schedule": {
+        "1": "B",
+        "2": "C",
+        "3": "A"
+      },
+      "total": 140
+    },
+    {
+      "name": "replacement_before",
+      "time": 69.367,
+      "day": 3,
+      "old_task": "B",
+      "unused_task": "A",
+      "gain": 10
+    },
+    {
+      "name": "replacement_after",
+      "time": 72.967,
+      "day": 3,
+      "task": "A",
+      "gain": 10
+    },
+    {
+      "name": "takeaway",
+      "time": 79.567
+    }
+  ],
+  "trace": [
+    {
+      "day": 3,
+      "added": [
+        {
+          "name": "A",
+          "deadline": 3,
+          "reward": 40
+        },
+        {
+          "name": "B",
+          "deadline": 3,
+          "reward": 30
+        }
+      ],
+      "available": [
+        {
+          "name": "A",
+          "deadline": 3,
+          "reward": 40
+        },
+        {
+          "name": "B",
+          "deadline": 3,
+          "reward": 30
+        }
+      ],
+      "chosen": {
+        "name": "A",
+        "deadline": 3,
+        "reward": 40
+      },
+      "remaining": [
+        {
+          "name": "B",
+          "deadline": 3,
+          "reward": 30
+        }
+      ],
+      "total": 40
+    },
+    {
+      "day": 2,
+      "added": [
+        {
+          "name": "C",
+          "deadline": 2,
+          "reward": 70
+        }
+      ],
+      "available": [
+        {
+          "name": "C",
+          "deadline": 2,
+          "reward": 70
+        },
+        {
+          "name": "B",
+          "deadline": 3,
+          "reward": 30
+        }
+      ],
+      "chosen": {
+        "name": "C",
+        "deadline": 2,
+        "reward": 70
+      },
+      "remaining": [
+        {
+          "name": "B",
+          "deadline": 3,
+          "reward": 30
+        }
+      ],
+      "total": 110
+    },
+    {
+      "day": 1,
+      "added": [
+        {
+          "name": "D",
+          "deadline": 1,
+          "reward": 10
+        }
+      ],
+      "available": [
+        {
+          "name": "B",
+          "deadline": 3,
+          "reward": 30
+        },
+        {
+          "name": "D",
+          "deadline": 1,
+          "reward": 10
+        }
+      ],
+      "chosen": {
+        "name": "B",
+        "deadline": 3,
+        "reward": 30
+      },
+      "remaining": [
+        {
+          "name": "D",
+          "deadline": 1,
+          "reward": 10
+        }
+      ],
+      "total": 140
+    }
+  ],
+  "proof_cases": [
+    {
+      "name": "swap",
+      "before": {
+        "1": "A",
+        "2": "C",
+        "3": "B"
+      },
+      "after": {
+        "1": "B",
+        "2": "C",
+        "3": "A"
+      },
+      "before_reward": 140,
+      "after_reward": 140
+    },
+    {
+      "name": "replace",
+      "before": {
+        "1": "D",
+        "2": "C",
+        "3": "B"
+      },
+      "after": {
+        "1": "D",
+        "2": "C",
+        "3": "A"
+      },
+      "before_reward": 110,
+      "after_reward": 120
+    }
+  ]
+}

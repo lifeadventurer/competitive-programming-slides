@@ -29,8 +29,8 @@ techniques.
 - [Advanced Range Data Structures](adv_ds/)
 
 Each topic may include both presentation slides and a handout version.
-The greedy lecture also includes a [silent exchange-argument animation](greedy/animation/)
-with its Manim source, a [presenter cue sheet](greedy/presenter-cues.md), and an
+The greedy lecture also includes [silent Manim animations](greedy/animation/)
+with their source, a [presenter cue sheet](greedy/presenter-cues.md), and an
 [offline presenter pack](greedy/greedy-presenter-pack.zip).
 
 ## Usage
