@@ -33,9 +33,8 @@ techniques.
 - [Advanced Range Data Structures](adv_ds/)
 
 Each topic may include both presentation slides and a handout version.
-The greedy lecture also includes [silent Manim animations](greedy/animation/)
-with their source, a [presenter cue sheet](greedy/presenter-cues.md), and an
-[offline presenter pack](greedy/greedy-presenter-pack.zip).
+Lecture sources and animations are maintained in the
+[lectures repository](https://github.com/lifeadventurer/competitive-programming-lectures).
 
 ## Usage
 
