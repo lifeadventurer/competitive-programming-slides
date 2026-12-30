@@ -6,6 +6,23 @@ The decks cover problem-solving habits, complexity analysis, common algorithms,
 data structures, graph algorithms, dynamic programming, and constructive
 techniques.
 
+## Practice
+
+[Browse the problem set](https://lifeadventurer.github.io/competitive-programming-slides/) or view the [catalog](practice.json).
+Filter by topic, difficulty, platform, and whether a problem appears in the slides.
+Shared links include your filters. Solved problems stay in your browser.
+
+To preview locally, run `python3 -m http.server 8000` in this directory and open
+`http://localhost:8000/`.
+
+To run the browser regression tests, keep the preview server running and use
+Node.js 20+, the `playwright` package, and Google Chrome in a second terminal.
+
+```bash
+npm install --no-save --package-lock=false playwright
+node --test tests/practice.test.cjs
+```
+
 ## Topics
 
 - [Introduction and Time Complexity](intro_cp/)

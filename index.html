@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Problem set · Competitive Programming</title>
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+  <header>
+    <strong><b>&lt;/&gt;</b> Competitive Programming</strong
+    ><a href="https://github.com/lifeadventurer/competitive-programming-slides"
+      >Lecture slides ↗</a
+    >
+  </header>
+  <main>
+    <div class="bar">
+      <h1>Problem set</h1>
+      <span id="progress"></span>
+    </div>
+    <div class="bar tools">
+      <input
+        id="search"
+        type="search"
+        placeholder="Search problems or concepts…"
+        aria-label="Search problems or concepts"
+      />
+      <button disabled id="share">Share filters</button
+      ><button disabled id="copy">Copy links</button
+      ><button disabled id="random">Random ↗</button>
+    </div>
+    <div id="storage-warning" role="status"></div>
+    <div id="message" role="status"></div>
+    <dialog id="manual-copy" aria-labelledby="copy-label">
+      <label id="copy-label" for="links">Copy the selected text manually</label>
+      <textarea id="links" readonly wrap="off"></textarea>
+      <button type="button">Close</button>
+    </dialog>
+    <div class="layout">
+      <form>
+        <div class="bar">
+          <strong>Filters</strong><button disabled type="reset">Reset</button>
+        </div>
+      </form>
+      <section>
+        <div id="count" aria-live="polite" aria-atomic="true">
+          Loading problems…
+        </div>
+        <div id="results"></div>
+      </section>
+    </div>
+  </main>
+</html>

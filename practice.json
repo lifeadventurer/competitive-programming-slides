@@ -1,0 +1,2547 @@
+{
+  "intro_cp": {
+    "easy": [
+      {
+        "title": "Static Range Sum Queries",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1646",
+        "focus": "One-dimensional prefix sums",
+        "in_slides": true
+      },
+      {
+        "title": "Running Sum of 1d Array",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/running-sum-of-1d-array/",
+        "focus": "Cumulative sums",
+        "in_slides": false
+      },
+      {
+        "title": "Range Sum Query - Immutable",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/range-sum-query-immutable/",
+        "focus": "Inclusive range queries",
+        "in_slides": false
+      }
+    ],
+    "medium": [
+      {
+        "title": "Forest Queries",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1652",
+        "focus": "Grid prefix sums",
+        "in_slides": true
+      },
+      {
+        "title": "Range Sum Query 2D - Immutable",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/range-sum-query-2d-immutable/",
+        "focus": "Rectangle inclusion-exclusion",
+        "in_slides": false
+      },
+      {
+        "title": "Breed Counting",
+        "platform": "USACO",
+        "url": "https://usaco.org/index.php?page=viewproblem2&cpid=572",
+        "contest": "USACO 2015 December Contest, Silver",
+        "focus": "One prefix array per breed",
+        "in_slides": false
+      }
+    ],
+    "hard": [
+      {
+        "title": "Hoof, Paper, Scissors",
+        "platform": "USACO",
+        "url": "https://usaco.org/index.php?page=viewproblem2&cpid=691",
+        "contest": "USACO 2017 January Contest, Silver",
+        "focus": "Prefix counts and one strategy change",
+        "in_slides": false
+      },
+      {
+        "title": "Greg and Array",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/295/A",
+        "focus": "Two layers of difference arrays",
+        "in_slides": false
+      },
+      {
+        "title": "New Year and Domino",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/611/C",
+        "focus": "Separate horizontal and vertical prefix grids",
+        "in_slides": false
+      }
+    ],
+    "challenging": [
+      {
+        "title": "Painting the Barn",
+        "platform": "USACO",
+        "url": "https://usaco.org/index.php?page=viewproblem2&cpid=919",
+        "contest": "USACO 2019 February Contest, Silver",
+        "focus": "Two-dimensional difference arrays",
+        "in_slides": false
+      },
+      {
+        "title": "Number of Ways",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/466/C",
+        "focus": "Counting pairs of valid prefix cuts",
+        "in_slides": false
+      },
+      {
+        "title": "Max Sum of Rectangle No Larger Than K",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/max-sum-of-rectangle-no-larger-than-k/",
+        "focus": "Row compression and ordered prefix sums",
+        "in_slides": false
+      }
+    ],
+    "insane": [
+      {
+        "title": "Rectangular Pasture",
+        "platform": "USACO",
+        "url": "https://usaco.org/index.php?page=viewproblem2&cpid=1063",
+        "contest": "USACO 2020 December Contest, Silver",
+        "focus": "Counting subsets with 2D prefix sums on compressed coordinates",
+        "in_slides": false
+      },
+      {
+        "title": "Animal Observation (hard version)",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/1304/F2",
+        "focus": "Row prefix sums for camera overlaps in optimized DP",
+        "in_slides": false
+      }
+    ]
+  },
+  "basic_ds": {
+    "easy": [
+      {
+        "title": "Implement Queue using Stacks",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/implement-queue-using-stacks/",
+        "focus": "Amortized stack transfers",
+        "in_slides": false
+      },
+      {
+        "title": "Distinct Numbers",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1621",
+        "focus": "Counting unique values with a set",
+        "in_slides": false
+      }
+    ],
+    "medium": [
+      {
+        "title": "Nearest Smaller Values",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1645",
+        "focus": "Monotonic stack",
+        "in_slides": false
+      },
+      {
+        "title": "Daily Temperatures",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/daily-temperatures/",
+        "focus": "Next greater element",
+        "in_slides": false
+      },
+      {
+        "title": "Min Stack",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/min-stack/",
+        "focus": "Maintaining a running minimum",
+        "in_slides": false
+      },
+      {
+        "title": "Querying Multiset",
+        "platform": "AtCoder",
+        "url": "https://atcoder.jp/contests/abc212/tasks/abc212_d?lang=en",
+        "contest": "ABC212 D",
+        "focus": "Heap with a global offset",
+        "in_slides": false
+      }
+    ],
+    "hard": [
+      {
+        "title": "Stick Divisions",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1161",
+        "focus": "Reversing cuts into minimum-cost merges with a min-heap",
+        "in_slides": true
+      },
+      {
+        "title": "Sliding Window Maximum",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/sliding-window-maximum/",
+        "focus": "Monotonic deque",
+        "in_slides": false
+      },
+      {
+        "title": "Sorting Queries",
+        "platform": "AtCoder",
+        "url": "https://atcoder.jp/contests/abc217/tasks/abc217_e?lang=en",
+        "contest": "ABC217 E",
+        "focus": "FIFO queue and min-heap",
+        "in_slides": false
+      }
+    ],
+    "challenging": [
+      {
+        "title": "Sliding Window Median",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1076",
+        "focus": "Multisets and a moving median",
+        "in_slides": true
+      },
+      {
+        "title": "Find Median from Data Stream",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/find-median-from-data-stream/",
+        "focus": "Two balanced heaps",
+        "in_slides": false
+      },
+      {
+        "title": "Largest Rectangle in Histogram",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/largest-rectangle-in-histogram/",
+        "focus": "Stack boundaries",
+        "in_slides": false
+      }
+    ],
+    "insane": [
+      {
+        "title": "Mike and Feet",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/547/B",
+        "focus": "Nearest smaller values for all window lengths",
+        "in_slides": false
+      },
+      {
+        "title": "Stack Exterminable Arrays",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/1223/F",
+        "focus": "Tracking stack states across prefixes",
+        "in_slides": false
+      }
+    ]
+  },
+  "sorting": {
+    "easy": [
+      {
+        "title": "Distinct Numbers",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1621",
+        "focus": "Grouping equal values",
+        "in_slides": false
+      },
+      {
+        "title": "Merge Sorted Array",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/merge-sorted-array/",
+        "focus": "Merging sorted runs",
+        "in_slides": false
+      }
+    ],
+    "medium": [
+      {
+        "title": "Apartments",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1084",
+        "focus": "Matching two sorted lists",
+        "in_slides": true
+      },
+      {
+        "title": "Restaurant Customers",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1619",
+        "focus": "Sorting arrival and departure events",
+        "in_slides": true
+      },
+      {
+        "title": "Merge Intervals",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/merge-intervals/",
+        "focus": "Sorting by endpoints",
+        "in_slides": false
+      }
+    ],
+    "hard": [
+      {
+        "title": "Largest Number",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/largest-number/",
+        "focus": "Custom comparison by concatenation",
+        "in_slides": false
+      },
+      {
+        "title": "ID",
+        "platform": "AtCoder",
+        "url": "https://atcoder.jp/contests/abc113/tasks/abc113_c?lang=en",
+        "contest": "ABC113 C",
+        "focus": "Chronological ranks and original indices",
+        "in_slides": false
+      },
+      {
+        "title": "Pair of Topics",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/1324/D",
+        "focus": "Sorting differences to count pairs",
+        "in_slides": false
+      }
+    ],
+    "challenging": [
+      {
+        "title": "Seating Arrangements (hard version)",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/1566/D2",
+        "focus": "Tie-breaking with repeated values",
+        "in_slides": false
+      },
+      {
+        "title": "Russian Doll Envelopes",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/russian-doll-envelopes/",
+        "focus": "Tie-breaking before a longest increasing subsequence",
+        "in_slides": false
+      },
+      {
+        "title": "Sleepy Cow Sorting",
+        "platform": "USACO",
+        "url": "https://usaco.org/index.php?page=viewproblem2&cpid=898",
+        "contest": "USACO 2019 January Contest, Gold",
+        "focus": "Sorted suffixes and insertion ranks",
+        "in_slides": false
+      }
+    ],
+    "insane": [
+      {
+        "title": "Out of Sorts",
+        "platform": "USACO",
+        "url": "https://usaco.org/index.php?page=viewproblem2&cpid=837",
+        "contest": "USACO 2018 US Open Contest, Gold",
+        "focus": "Counting crossings at each boundary in bidirectional sorting",
+        "in_slides": false
+      },
+      {
+        "title": "Money for Nothing",
+        "platform": "QOJ",
+        "url": "https://qoj.ac/problem/2770",
+        "contest": "ICPC World Finals 2017",
+        "focus": "Sorting offers and pruning dominated points before divide and conquer",
+        "in_slides": false
+      }
+    ]
+  },
+  "binary_search": {
+    "easy": [
+      {
+        "title": "Binary Search",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/binary-search/",
+        "focus": "Exact search",
+        "in_slides": false
+      },
+      {
+        "title": "Search Insert Position",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/search-insert-position/",
+        "focus": "Lower bound",
+        "in_slides": false
+      },
+      {
+        "title": "Counting 2",
+        "platform": "AtCoder",
+        "url": "https://atcoder.jp/contests/abc231/tasks/abc231_c?lang=en",
+        "contest": "ABC231 C",
+        "focus": "Threshold counts in a sorted array",
+        "in_slides": false
+      }
+    ],
+    "medium": [
+      {
+        "title": "Find First and Last Position of Element in Sorted Array",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/",
+        "focus": "Lower and upper bounds",
+        "in_slides": false
+      },
+      {
+        "title": "Koko Eating Bananas",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/koko-eating-bananas/",
+        "focus": "First feasible speed",
+        "in_slides": false
+      },
+      {
+        "title": "Factory Machines",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1620",
+        "focus": "First feasible production time",
+        "in_slides": true
+      }
+    ],
+    "hard": [
+      {
+        "title": "Array Division",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1085",
+        "focus": "Greedy partition feasibility",
+        "in_slides": true
+      },
+      {
+        "title": "Social Distancing",
+        "platform": "USACO",
+        "url": "https://usaco.org/index.php?page=viewproblem2&cpid=1038",
+        "contest": "USACO 2020 US Open Contest, Silver",
+        "focus": "Last feasible spacing",
+        "in_slides": false
+      }
+    ],
+    "challenging": [
+      {
+        "title": "Multiplication Table",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/2422",
+        "focus": "Counting products below a threshold",
+        "in_slides": false
+      },
+      {
+        "title": "Magic Ship",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/1117/C",
+        "focus": "Reachability after repeated wind cycles",
+        "in_slides": false
+      },
+      {
+        "title": "Pairs",
+        "platform": "AtCoder",
+        "url": "https://atcoder.jp/contests/abc155/tasks/abc155_d?lang=en",
+        "contest": "ABC155 D",
+        "focus": "Counting signed products",
+        "in_slides": false
+      }
+    ],
+    "insane": [
+      {
+        "title": "Angry Cows",
+        "platform": "USACO",
+        "url": "https://usaco.org/index.php?page=viewproblem2&cpid=597",
+        "contest": "USACO 2016 January Contest, Gold",
+        "focus": "Searching the initial blast radius with chain reactions",
+        "in_slides": false
+      },
+      {
+        "title": "Sign on Fence",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/484/E",
+        "focus": "Threshold search with persistent segment trees",
+        "in_slides": false
+      }
+    ]
+  },
+  "two_pointers": {
+    "easy": [
+      {
+        "title": "Move Zeroes",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/move-zeroes/",
+        "focus": "Read and write pointers",
+        "in_slides": false
+      },
+      {
+        "title": "Sum of Two Values",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1640",
+        "focus": "Opposite pointers with original indices",
+        "in_slides": true
+      }
+    ],
+    "medium": [
+      {
+        "title": "Subarray Sums I",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1660",
+        "focus": "Sliding window with positive array elements",
+        "in_slides": true
+      },
+      {
+        "title": "Playlist",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1141",
+        "focus": "Longest distinct window",
+        "in_slides": true
+      },
+      {
+        "title": "Longest Substring Without Repeating Characters",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+        "focus": "Last occurrence boundaries",
+        "in_slides": false
+      }
+    ],
+    "hard": [
+      {
+        "title": "Distinct Values Subarrays II",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/2428",
+        "focus": "Counting windows with at most k distinct values",
+        "in_slides": true
+      },
+      {
+        "title": "Longest X",
+        "platform": "AtCoder",
+        "url": "https://atcoder.jp/contests/abc229/tasks/abc229_d?lang=en",
+        "contest": "ABC229 D",
+        "focus": "Longest window within a replacement budget",
+        "in_slides": false
+      },
+      {
+        "title": "Vasya and String",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/676/C",
+        "focus": "Two target characters and a change budget",
+        "in_slides": false
+      }
+    ],
+    "challenging": [
+      {
+        "title": "Minimum Window Substring",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/minimum-window-substring/",
+        "focus": "Meeting multiple frequency requirements",
+        "in_slides": false
+      },
+      {
+        "title": "Subarrays with K Different Integers",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/subarrays-with-k-different-integers/",
+        "focus": "Subtracting two at-most counts",
+        "in_slides": false
+      },
+      {
+        "title": "R2D2 and Droid Army",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/514/D",
+        "focus": "Multiple monotonic queues",
+        "in_slides": false
+      }
+    ],
+    "insane": [
+      {
+        "title": "Boring Segments",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/1555/E",
+        "focus": "Sliding intervals with a range minimum tree",
+        "in_slides": false
+      },
+      {
+        "title": "Let Them Slide",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/1208/E",
+        "focus": "Sliding maxima across possible alignments",
+        "in_slides": false
+      }
+    ]
+  },
+  "compression": {
+    "easy": [
+      {
+        "title": "Rank Transform of an Array",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/rank-transform-of-an-array/",
+        "focus": "Dense ranks with duplicates",
+        "in_slides": false
+      },
+      {
+        "title": "How Many Numbers Are Smaller Than the Current Number",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/",
+        "focus": "First positions in sorted order",
+        "in_slides": false
+      }
+    ],
+    "medium": [
+      {
+        "title": "Reorder Cards",
+        "platform": "AtCoder",
+        "url": "https://atcoder.jp/contests/abc213/tasks/abc213_c?lang=en",
+        "contest": "ABC213 C",
+        "focus": "Independent row and column ranks",
+        "in_slides": true
+      },
+      {
+        "title": "Online games",
+        "platform": "AtCoder",
+        "url": "https://atcoder.jp/contests/abc221/tasks/abc221_d?lang=en",
+        "contest": "ABC221 D",
+        "focus": "Sweeping compressed time intervals",
+        "in_slides": false
+      }
+    ],
+    "hard": [
+      {
+        "title": "Salary Queries",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1144",
+        "focus": "Compressed salary frequencies with updates",
+        "in_slides": true
+      },
+      {
+        "title": "Skyscrapers",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/1137/A",
+        "focus": "Separate row and column rank tables",
+        "in_slides": false
+      },
+      {
+        "title": "Snuke Prime",
+        "platform": "AtCoder",
+        "url": "https://atcoder.jp/contests/abc188/tasks/abc188_d?lang=en",
+        "contest": "ABC188 D",
+        "focus": "Preserving lengths between compressed dates",
+        "in_slides": false
+      }
+    ],
+    "challenging": [
+      {
+        "title": "Count of Smaller Numbers After Self",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/count-of-smaller-numbers-after-self/",
+        "focus": "Compressed frequencies in reverse order",
+        "in_slides": false
+      },
+      {
+        "title": "Petya and Array",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/1042/D",
+        "focus": "Ranking prefix sums and counting previous values",
+        "in_slides": false
+      },
+      {
+        "title": "Rectangular Pasture",
+        "platform": "USACO",
+        "url": "https://usaco.org/index.php?page=viewproblem2&cpid=1063",
+        "contest": "USACO 2020 December Contest, Silver",
+        "focus": "Compressed coordinates and rectangle counts",
+        "in_slides": false
+      }
+    ],
+    "insane": [
+      {
+        "title": "Area of Rectangles",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1741",
+        "focus": "Compressed sweep line with covered lengths",
+        "in_slides": false
+      },
+      {
+        "title": "MEX Queries",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/817/F",
+        "focus": "Compressed interval endpoints and lazy updates",
+        "in_slides": false
+      }
+    ]
+  },
+  "hashing": {
+    "easy": [
+      {
+        "title": "Two Sum",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/two-sum/",
+        "focus": "Complement lookup",
+        "in_slides": false
+      },
+      {
+        "title": "Contains Duplicate",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/contains-duplicate/",
+        "focus": "Membership checks",
+        "in_slides": false
+      }
+    ],
+    "medium": [
+      {
+        "title": "Group Anagrams",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/group-anagrams/",
+        "focus": "Canonical frequency keys",
+        "in_slides": false
+      },
+      {
+        "title": "Same Differences",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/1520/D",
+        "focus": "Counting equal transformed keys",
+        "in_slides": false
+      },
+      {
+        "title": "Subarray Sum Equals K",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/subarray-sum-equals-k/",
+        "focus": "Counting prior prefix sums",
+        "in_slides": false
+      },
+      {
+        "title": "Subarray Sums II",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1661",
+        "focus": "Signed subarrays and prefix frequencies",
+        "in_slides": true
+      },
+      {
+        "title": "4Sum II",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/4sum-ii/",
+        "focus": "Counting complementary pair sums from four separate arrays",
+        "in_slides": false
+      }
+    ],
+    "hard": [
+      {
+        "title": "Sum of Four Values",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1642",
+        "focus": "Matching pair sums while keeping all four indices distinct",
+        "in_slides": true
+      },
+      {
+        "title": "This Message Will Self-Destruct in 5s",
+        "platform": "AtCoder",
+        "url": "https://atcoder.jp/contests/abc166/tasks/abc166_e?lang=en",
+        "contest": "ABC166 E",
+        "focus": "Matching two transformed indices",
+        "in_slides": false
+      }
+    ],
+    "challenging": [
+      {
+        "title": "Molly's Chemicals",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/776/C",
+        "focus": "Prefix lookups for powers of a target",
+        "in_slides": false
+      },
+      {
+        "title": "Cowpatibility",
+        "platform": "USACO",
+        "url": "https://usaco.org/index.php?page=viewproblem2&cpid=862",
+        "contest": "USACO 2018 December Contest, Gold",
+        "focus": "Subset keys and inclusion-exclusion",
+        "in_slides": false
+      },
+      {
+        "title": "Substring with Concatenation of All Words",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/substring-with-concatenation-of-all-words/",
+        "focus": "Word counts in aligned windows",
+        "in_slides": false
+      }
+    ],
+    "insane": [
+      {
+        "title": "Product Equality",
+        "platform": "AtCoder",
+        "url": "https://atcoder.jp/contests/abc339/tasks/abc339_f?lang=en",
+        "contest": "ABC339 F",
+        "focus": "Randomized modular fingerprints for large products",
+        "in_slides": false
+      },
+      {
+        "title": "First of Her Name",
+        "platform": "QOJ",
+        "url": "https://qoj.ac/problem/2343",
+        "contest": "ICPC World Finals 2019",
+        "focus": "Rolling hashes for name prefixes along ancestor chains",
+        "in_slides": false
+      }
+    ]
+  },
+  "ordered_ds": {
+    "easy": [
+      {
+        "title": "Concert Tickets",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1091",
+        "focus": "Affordable predecessor with duplicates",
+        "in_slides": false
+      },
+      {
+        "title": "Kth Largest Element in a Stream",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/kth-largest-element-in-a-stream/",
+        "focus": "Keeping the largest k values in a bounded multiset",
+        "in_slides": false
+      }
+    ],
+    "medium": [
+      {
+        "title": "Cutting Woods",
+        "platform": "AtCoder",
+        "url": "https://atcoder.jp/contests/abc217/tasks/abc217_d?lang=en",
+        "contest": "ABC217 D",
+        "focus": "Neighboring cuts in a set",
+        "in_slides": false
+      },
+      {
+        "title": "Traffic Lights",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1163",
+        "focus": "Ordered cuts and a multiset of gaps",
+        "in_slides": true
+      },
+      {
+        "title": "My Calendar I",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/my-calendar-i/",
+        "focus": "Interval predecessor and successor checks",
+        "in_slides": false
+      }
+    ],
+    "hard": [
+      {
+        "title": "Sliding Window Median",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1076",
+        "focus": "Lower median with duplicate keys",
+        "in_slides": true
+      },
+      {
+        "title": "Josephus Problem II",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/2163",
+        "focus": "Order statistics and cyclic deletion",
+        "in_slides": true
+      },
+      {
+        "title": "Salary Queries",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1144",
+        "focus": "Inclusive salary counts by rank",
+        "in_slides": true
+      },
+      {
+        "title": "Maximum Subarray Sum II",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1644",
+        "focus": "Minimum prefix sum over a moving interval",
+        "in_slides": true
+      },
+      {
+        "title": "Best Performances",
+        "platform": "AtCoder",
+        "url": "https://atcoder.jp/contests/abc306/tasks/abc306_e?lang=en",
+        "contest": "ABC306 E",
+        "focus": "Maintaining the sum of the largest k values",
+        "in_slides": false
+      }
+    ],
+    "challenging": [
+      {
+        "title": "Sliding Window Cost",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1077",
+        "focus": "Two multisets with running sums",
+        "in_slides": true
+      },
+      {
+        "title": "Nested Ranges Count",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/2169",
+        "focus": "Two ordered scans with tied endpoints",
+        "in_slides": true
+      }
+    ],
+    "insane": [
+      {
+        "title": "Two Types of Spells",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/1398/E",
+        "focus": "Ordered partitions with a constraint on bonuses",
+        "in_slides": false
+      },
+      {
+        "title": "Points",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/19/D",
+        "focus": "Dynamic two-dimensional successor queries",
+        "in_slides": false
+      }
+    ]
+  },
+  "greedy": {
+    "easy": [
+      {
+        "title": "Assign Cookies",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/assign-cookies/",
+        "focus": "Smallest feasible match",
+        "in_slides": false
+      },
+      {
+        "title": "Ferris Wheel",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1090",
+        "focus": "Pairing opposite extremes",
+        "in_slides": true
+      }
+    ],
+    "medium": [
+      {
+        "title": "Movie Festival",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1629",
+        "focus": "Earliest finishing interval",
+        "in_slides": true
+      },
+      {
+        "title": "Jump Game",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/jump-game/",
+        "focus": "Farthest reachable prefix",
+        "in_slides": false
+      },
+      {
+        "title": "Stick Lengths",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1074",
+        "focus": "Median and absolute deviations",
+        "in_slides": false
+      }
+    ],
+    "hard": [
+      {
+        "title": "Missing Coin Sum",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/2183",
+        "focus": "Extending a reachable sum interval",
+        "in_slides": false
+      },
+      {
+        "title": "Tasks and Deadlines",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1630",
+        "focus": "Pairwise exchange by task duration",
+        "in_slides": false
+      },
+      {
+        "title": "Gas Station",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/gas-station/",
+        "focus": "Eliminating infeasible starting points",
+        "in_slides": false
+      }
+    ],
+    "challenging": [
+      {
+        "title": "Potions (Hard Version)",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/1526/C2",
+        "focus": "Undoing the worst choice with a heap",
+        "in_slides": false
+      },
+      {
+        "title": "Minimum Number of Refueling Stops",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/minimum-number-of-refueling-stops/",
+        "focus": "Delayed selection of fuel stops",
+        "in_slides": false
+      },
+      {
+        "title": "Least Prefix Sum",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/1779/C",
+        "focus": "Flipping signs to repair prefix constraints",
+        "in_slides": false
+      }
+    ],
+    "insane": [
+      {
+        "title": "Buy Low Sell High",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/865/D",
+        "focus": "Replacing earlier trades with heap operations",
+        "in_slides": false
+      },
+      {
+        "title": "Least Cost Bracket Sequence",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/3/D",
+        "focus": "Repairing prefix balance at minimum cost",
+        "in_slides": false
+      }
+    ]
+  },
+  "adv_greedy": {
+    "easy": [
+      {
+        "title": "Movie Festival",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1629",
+        "focus": "Single-viewer scheduling",
+        "in_slides": false
+      },
+      {
+        "title": "Non-overlapping Intervals",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/non-overlapping-intervals/",
+        "focus": "Maximizing compatible intervals",
+        "in_slides": false
+      }
+    ],
+    "medium": [
+      {
+        "title": "Room Allocation",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1164",
+        "focus": "Room reuse with strict endpoint rules",
+        "in_slides": true
+      },
+      {
+        "title": "Minimum Number of Arrows to Burst Balloons",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/",
+        "focus": "Closed intervals and endpoint ties",
+        "in_slides": false
+      },
+      {
+        "title": "Summer Vacation",
+        "platform": "AtCoder",
+        "url": "https://atcoder.jp/contests/abc137/tasks/abc137_d?lang=en",
+        "contest": "ABC137 D",
+        "focus": "Selecting available jobs by reward",
+        "in_slides": false
+      }
+    ],
+    "hard": [
+      {
+        "title": "Movie Festival II",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1632",
+        "focus": "Latest compatible viewer",
+        "in_slides": true
+      },
+      {
+        "title": "Maximum Number of Events That Can Be Attended",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/maximum-number-of-events-that-can-be-attended/",
+        "focus": "Earliest deadline among available events",
+        "in_slides": false
+      },
+      {
+        "title": "Printing Machine",
+        "platform": "AtCoder",
+        "url": "https://atcoder.jp/contests/abc325/tasks/abc325_d?lang=en",
+        "contest": "ABC325 D",
+        "focus": "Skipping idle time during a deadline sweep",
+        "in_slides": false
+      }
+    ],
+    "challenging": [
+      {
+        "title": "Too Many Segments (hard version)",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/1249/D2",
+        "focus": "Removing the latest-ending active interval",
+        "in_slides": false
+      },
+      {
+        "title": "Course Schedule III",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/course-schedule-iii/",
+        "focus": "Replacing the longest accepted course",
+        "in_slides": false
+      },
+      {
+        "title": "Projects",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1140",
+        "focus": "Using interval DP when weights break earliest-finish greedy scheduling",
+        "in_slides": true
+      }
+    ],
+    "insane": [
+      {
+        "title": "Maximum Number of Tasks You Can Assign",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/maximum-number-of-tasks-you-can-assign/",
+        "focus": "Greedy matching with limited boosts",
+        "in_slides": false
+      },
+      {
+        "title": "Two Types of Spells",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/1398/E",
+        "focus": "Choosing which spells to double after each update",
+        "in_slides": false
+      }
+    ]
+  },
+  "dynamic_programming": {
+    "easy": [
+      {
+        "title": "Dice Combinations",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1633",
+        "focus": "Counting ways to reach a target",
+        "in_slides": true
+      },
+      {
+        "title": "Climbing Stairs",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/climbing-stairs/",
+        "focus": "Counting ways to reach a step from the previous two steps",
+        "in_slides": false
+      },
+      {
+        "title": "Frog 1",
+        "platform": "AtCoder",
+        "url": "https://atcoder.jp/contests/dp/tasks/dp_a?lang=en",
+        "contest": "Educational DP Contest A",
+        "focus": "Minimum cost over short jumps",
+        "in_slides": false
+      }
+    ],
+    "medium": [
+      {
+        "title": "Minimizing Coins",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1634",
+        "focus": "Minimum coin count",
+        "in_slides": true
+      },
+      {
+        "title": "Removing Digits",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1637",
+        "focus": "Digit transitions",
+        "in_slides": true
+      },
+      {
+        "title": "Grid Paths I",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1638",
+        "focus": "Grid DP with obstacles",
+        "in_slides": true
+      }
+    ],
+    "hard": [
+      {
+        "title": "Book Shop",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1158",
+        "focus": "One-dimensional 0/1 knapsack",
+        "in_slides": true
+      },
+      {
+        "title": "Array Description",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1746",
+        "focus": "Counting sequences with neighboring constraints",
+        "in_slides": true
+      },
+      {
+        "title": "LCS",
+        "platform": "AtCoder",
+        "url": "https://atcoder.jp/contests/dp/tasks/dp_f?lang=en",
+        "contest": "Educational DP Contest F",
+        "focus": "Reconstructing a longest common subsequence",
+        "in_slides": false
+      },
+      {
+        "title": "Edit Distance",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1639",
+        "focus": "Insertion, deletion and substitution costs",
+        "in_slides": false
+      }
+    ],
+    "challenging": [
+      {
+        "title": "Knapsack 2",
+        "platform": "AtCoder",
+        "url": "https://atcoder.jp/contests/dp/tasks/dp_e?lang=en",
+        "contest": "Educational DP Contest E",
+        "focus": "Knapsack indexed by value",
+        "in_slides": false
+      },
+      {
+        "title": "Matching",
+        "platform": "AtCoder",
+        "url": "https://atcoder.jp/contests/dp/tasks/dp_o?lang=en",
+        "contest": "Educational DP Contest O",
+        "focus": "Counting matchings with subset states",
+        "in_slides": false
+      },
+      {
+        "title": "Elevator Rides",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1653",
+        "focus": "Subset DP minimizing rides, then the load of the last ride",
+        "in_slides": false
+      }
+    ],
+    "insane": [
+      {
+        "title": "Yet Another Minimization Problem",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/868/F",
+        "focus": "Divide-and-conquer DP with a moving cost window",
+        "in_slides": false
+      },
+      {
+        "title": "Aliens",
+        "platform": "QOJ",
+        "url": "https://qoj.ac/problem/2784",
+        "contest": "IOI 2016",
+        "focus": "Optimizing a fixed number of groups with a penalty",
+        "in_slides": false
+      }
+    ]
+  },
+  "constructive": {
+    "easy": [
+      {
+        "title": "Permutations",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1070",
+        "focus": "Separating odd and even values",
+        "in_slides": true
+      },
+      {
+        "title": "DI String Match",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/di-string-match/",
+        "focus": "Choosing unused extremes",
+        "in_slides": false
+      }
+    ],
+    "medium": [
+      {
+        "title": "Gray Code",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/2205",
+        "focus": "Reflected Gray code",
+        "in_slides": true
+      },
+      {
+        "title": "Two Sets",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1092",
+        "focus": "Partitioning consecutive integers",
+        "in_slides": false
+      },
+      {
+        "title": "Palindrome Reorder",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1755",
+        "focus": "Pairing characters around a center",
+        "in_slides": false
+      }
+    ],
+    "hard": [
+      {
+        "title": "Beautiful Arrangement II",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/beautiful-arrangement-ii/",
+        "focus": "Alternating extremes to control distinct gaps",
+        "in_slides": false
+      },
+      {
+        "title": "Beautiful Array",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/beautiful-array/",
+        "focus": "Building odd and even halves recursively",
+        "in_slides": false
+      },
+      {
+        "title": "k-LCM (hard version)",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/1497/C2",
+        "focus": "Decomposing an integer under an LCM limit",
+        "in_slides": false
+      }
+    ],
+    "challenging": [
+      {
+        "title": "Increasing Subsequences",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/1922/E",
+        "focus": "Encoding a count with increasing subsequences",
+        "in_slides": false
+      },
+      {
+        "title": "Fox and Minimal path",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/388/B",
+        "focus": "Constructing a graph with a prescribed shortest-path count",
+        "in_slides": false
+      },
+      {
+        "title": "Crazy Diamond",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/1148/C",
+        "focus": "Sorting with distance-constrained swaps",
+        "in_slides": false
+      }
+    ],
+    "insane": [
+      {
+        "title": "Prefix Product Sequence",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/487/C",
+        "focus": "Prescribing distinct modular prefix products",
+        "in_slides": true
+      },
+      {
+        "title": "Filling Trominos",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/2423",
+        "focus": "Tiling a grid with reusable L-tromino patterns",
+        "in_slides": false
+      }
+    ]
+  },
+  "adv_ds": {
+    "easy": [
+      {
+        "title": "Static Range Minimum Queries",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1647",
+        "focus": "Static range minima with a sparse table",
+        "in_slides": true
+      },
+      {
+        "title": "Point Add Range Sum",
+        "platform": "Library Checker",
+        "url": "https://judge.yosupo.jp/problem/point_add_range_sum",
+        "focus": "Fenwick tree point additions",
+        "in_slides": false
+      },
+      {
+        "title": "Dynamic Range Sum Queries",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1648",
+        "focus": "Fenwick tree assignment updates",
+        "in_slides": true
+      }
+    ],
+    "medium": [
+      {
+        "title": "Dynamic Range Minimum Queries",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1649",
+        "focus": "Segment tree point updates",
+        "in_slides": true
+      },
+      {
+        "title": "Range Update Queries",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1651",
+        "focus": "Range additions and point queries",
+        "in_slides": true
+      },
+      {
+        "title": "Segment Tree",
+        "platform": "AtCoder",
+        "url": "https://atcoder.jp/contests/practice2/tasks/practice2_j?lang=en",
+        "contest": "AtCoder Library Practice Contest J",
+        "focus": "Segment tree boundary search",
+        "in_slides": false
+      }
+    ],
+    "hard": [
+      {
+        "title": "Hotel Queries",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1143",
+        "focus": "Descending to the first feasible leaf",
+        "in_slides": true
+      },
+      {
+        "title": "List Removals",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1749",
+        "focus": "Selecting the kth active index",
+        "in_slides": false
+      },
+      {
+        "title": "Forest Queries II",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1739",
+        "focus": "Two-dimensional Fenwick tree",
+        "in_slides": false
+      },
+      {
+        "title": "Subarray Sum Queries",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1190",
+        "focus": "Combining maximum subarray summaries",
+        "in_slides": false
+      }
+    ],
+    "challenging": [
+      {
+        "title": "Range Updates and Sums",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1735",
+        "focus": "Composing assignment and addition tags",
+        "in_slides": false
+      },
+      {
+        "title": "Range Affine Range Sum",
+        "platform": "AtCoder",
+        "url": "https://atcoder.jp/contests/practice2/tasks/practice2_k?lang=en",
+        "contest": "AtCoder Library Practice Contest K",
+        "focus": "Affine lazy propagation",
+        "in_slides": false
+      },
+      {
+        "title": "Vacation Query",
+        "platform": "AtCoder",
+        "url": "https://atcoder.jp/contests/abc322/tasks/abc322_f?lang=en",
+        "contest": "ABC322 F",
+        "focus": "Longest runs under bit flips",
+        "in_slides": false
+      },
+      {
+        "title": "Circular RMQ",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/52/C",
+        "focus": "Lazy additions on circular intervals",
+        "in_slides": false
+      }
+    ],
+    "insane": [
+      {
+        "title": "Wall",
+        "platform": "QOJ",
+        "url": "https://qoj.ac/problem/1147",
+        "contest": "IOI 2014",
+        "focus": "Composing range clamps in a lazy tree",
+        "in_slides": false
+      },
+      {
+        "title": "Range Chmin Chmax Add Range Sum",
+        "platform": "Library Checker",
+        "url": "https://judge.yosupo.jp/problem/range_chmin_chmax_add_range_sum",
+        "focus": "Segment tree beats",
+        "in_slides": false
+      }
+    ]
+  },
+  "basic_graph": {
+    "easy": [
+      {
+        "title": "Flood Fill",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/flood-fill/",
+        "focus": "Grid traversal",
+        "in_slides": false
+      },
+      {
+        "title": "Counting Rooms",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1192",
+        "focus": "Flood fill and component counting",
+        "in_slides": true
+      },
+      {
+        "title": "Find if Path Exists in Graph",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/find-if-path-exists-in-graph/",
+        "focus": "Reachability in an adjacency list",
+        "in_slides": false
+      }
+    ],
+    "medium": [
+      {
+        "title": "Building Roads",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1666",
+        "focus": "Joining connected components",
+        "in_slides": true
+      },
+      {
+        "title": "Message Route",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1667",
+        "focus": "BFS with parent pointers",
+        "in_slides": true
+      },
+      {
+        "title": "Building Teams",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1668",
+        "focus": "Bipartite coloring",
+        "in_slides": false
+      }
+    ],
+    "hard": [
+      {
+        "title": "Labyrinth",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1193",
+        "focus": "Recovering a shortest grid path",
+        "in_slides": true
+      },
+      {
+        "title": "Rotting Oranges",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/rotting-oranges/",
+        "focus": "Multi-source BFS",
+        "in_slides": false
+      },
+      {
+        "title": "Round Trip",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1669",
+        "focus": "Cycle detection and reconstruction",
+        "in_slides": false
+      }
+    ],
+    "challenging": [
+      {
+        "title": "Monsters",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1194",
+        "focus": "Escape paths with competing arrival times",
+        "in_slides": true
+      },
+      {
+        "title": "Third Avenue",
+        "platform": "AtCoder",
+        "url": "https://atcoder.jp/contests/abc184/tasks/abc184_e?lang=en",
+        "contest": "ABC184 E",
+        "focus": "BFS with teleport groups",
+        "in_slides": false
+      },
+      {
+        "title": "Fair",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/986/A",
+        "focus": "Multi-source BFS by type",
+        "in_slides": false
+      }
+    ],
+    "insane": [
+      {
+        "title": "Keyboarding",
+        "platform": "QOJ",
+        "url": "https://qoj.ac/problem/4681",
+        "contest": "ICPC World Finals 2015",
+        "focus": "BFS on keyboard positions and typed prefixes",
+        "in_slides": false
+      },
+      {
+        "title": "Connected Components?",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/920/E",
+        "focus": "Traversing a large complement graph",
+        "in_slides": false
+      }
+    ]
+  },
+  "dag": {
+    "easy": [
+      {
+        "title": "Course Schedule",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/course-schedule/",
+        "focus": "Detecting prerequisite cycles",
+        "in_slides": false
+      },
+      {
+        "title": "Course Schedule",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1679",
+        "focus": "Topological order",
+        "in_slides": true
+      }
+    ],
+    "medium": [
+      {
+        "title": "Longest Path",
+        "platform": "AtCoder",
+        "url": "https://atcoder.jp/contests/dp/tasks/dp_g?lang=en",
+        "contest": "Educational DP Contest G",
+        "focus": "Longest path length in a DAG",
+        "in_slides": false
+      },
+      {
+        "title": "Restricted Permutation",
+        "platform": "AtCoder",
+        "url": "https://atcoder.jp/contests/abc223/tasks/abc223_d?lang=en",
+        "contest": "ABC223 D",
+        "focus": "Lexicographically smallest topological order",
+        "in_slides": false
+      },
+      {
+        "title": "Game Routes",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1681",
+        "focus": "Counting paths in topological order",
+        "in_slides": true
+      }
+    ],
+    "hard": [
+      {
+        "title": "Longest Flight Route",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1680",
+        "focus": "Longest path reconstruction",
+        "in_slides": true
+      },
+      {
+        "title": "Timeline",
+        "platform": "USACO",
+        "url": "https://usaco.org/index.php?page=viewproblem2&cpid=1017",
+        "contest": "USACO 2020 February Contest, Gold",
+        "focus": "Propagating earliest feasible dates",
+        "in_slides": false
+      },
+      {
+        "title": "Find Permutation",
+        "platform": "AtCoder",
+        "url": "https://atcoder.jp/contests/abc291/tasks/abc291_e?lang=en",
+        "contest": "ABC291 E",
+        "focus": "Detecting a unique topological order",
+        "in_slides": false
+      }
+    ],
+    "challenging": [
+      {
+        "title": "Substring",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/919/D",
+        "focus": "Per-letter DP with cycle detection",
+        "in_slides": false
+      },
+      {
+        "title": "Directing Edges",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/1385/E",
+        "focus": "Orienting edges by topological order",
+        "in_slides": false
+      },
+      {
+        "title": "Journey",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/721/C",
+        "focus": "Longest affordable route with reconstruction",
+        "in_slides": false
+      }
+    ],
+    "insane": [
+      {
+        "title": "Coin Collector",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1686",
+        "focus": "Condensing components before path DP",
+        "in_slides": false
+      },
+      {
+        "title": "Fedor and Essay",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/467/D",
+        "focus": "Propagating the best replacement over a condensation DAG",
+        "in_slides": false
+      }
+    ]
+  },
+  "dsu": {
+    "easy": [
+      {
+        "title": "Disjoint Set Union",
+        "platform": "AtCoder",
+        "url": "https://atcoder.jp/contests/practice2/tasks/practice2_a?lang=en",
+        "contest": "AtCoder Library Practice Contest A",
+        "focus": "Union and connectivity queries",
+        "in_slides": false
+      },
+      {
+        "title": "Number of Provinces",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/number-of-provinces/",
+        "focus": "Counting components",
+        "in_slides": false
+      },
+      {
+        "title": "Building Roads",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1666",
+        "focus": "Choosing component representatives",
+        "in_slides": true
+      }
+    ],
+    "medium": [
+      {
+        "title": "Road Construction",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1676",
+        "focus": "Tracking component sizes and counts",
+        "in_slides": true
+      },
+      {
+        "title": "Redundant Connection",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/redundant-connection/",
+        "focus": "Cycle detection during insertion",
+        "in_slides": false
+      },
+      {
+        "title": "Road Reparation",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1675",
+        "focus": "Kruskal connectivity checks",
+        "in_slides": true
+      }
+    ],
+    "hard": [
+      {
+        "title": "Confluence",
+        "platform": "AtCoder",
+        "url": "https://atcoder.jp/contests/abc183/tasks/abc183_f?lang=en",
+        "contest": "ABC183 F",
+        "focus": "Per-component frequency maps",
+        "in_slides": false
+      },
+      {
+        "title": "Closing the Farm",
+        "platform": "USACO",
+        "url": "https://usaco.org/index.php?page=viewproblem2&cpid=646",
+        "contest": "USACO 2016 US Open Contest, Gold",
+        "focus": "Reversing vertex deletions",
+        "in_slides": false
+      },
+      {
+        "title": "Network Breakdown",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1677",
+        "focus": "Reversing edge deletions",
+        "in_slides": true
+      },
+      {
+        "title": "MooTube",
+        "platform": "USACO",
+        "url": "https://usaco.org/index.php?page=viewproblem2&cpid=789",
+        "contest": "USACO 2018 January Contest, Gold",
+        "focus": "Offline threshold connectivity",
+        "in_slides": false
+      },
+      {
+        "title": "Checking Existence of Edge Length Limited Paths",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/checking-existence-of-edge-length-limited-paths/",
+        "focus": "Sorting queries with strict weight limits",
+        "in_slides": false
+      }
+    ],
+    "challenging": [
+      {
+        "title": "Favorite Colors",
+        "platform": "USACO",
+        "url": "https://usaco.org/index.php?page=viewproblem2&cpid=1042",
+        "contest": "USACO 2020 US Open Contest, Gold",
+        "focus": "Merging forced equivalence classes",
+        "in_slides": false
+      },
+      {
+        "title": "Artwork",
+        "platform": "QOJ",
+        "url": "https://qoj.ac/problem/4759",
+        "contest": "Nordic Collegiate Programming Contest 2016",
+        "focus": "Reversing grid updates with overlapping strokes",
+        "in_slides": false
+      }
+    ],
+    "insane": [
+      {
+        "title": "Dynamic Connectivity",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/2133",
+        "focus": "Rollback DSU over time intervals",
+        "in_slides": false
+      },
+      {
+        "title": "Painting Edges",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/576/E",
+        "focus": "Rollback DSU with color and parity constraints",
+        "in_slides": false
+      }
+    ]
+  },
+  "mst": {
+    "easy": [
+      {
+        "title": "Road Reparation",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1675",
+        "focus": "Kruskal and disconnected graphs",
+        "in_slides": true
+      },
+      {
+        "title": "Minimum Spanning Tree",
+        "platform": "Library Checker",
+        "url": "https://judge.yosupo.jp/problem/minimum_spanning_tree",
+        "focus": "Returning the selected edges",
+        "in_slides": false
+      }
+    ],
+    "medium": [
+      {
+        "title": "Min Cost to Connect All Points",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/min-cost-to-connect-all-points/",
+        "focus": "Dense Prim on Manhattan distances",
+        "in_slides": false
+      },
+      {
+        "title": "Moocast",
+        "platform": "USACO",
+        "url": "https://usaco.org/index.php?page=viewproblem2&cpid=669",
+        "contest": "USACO 2016 December Contest, Gold",
+        "focus": "Minimum bottleneck connection radius",
+        "in_slides": false
+      },
+      {
+        "title": "Destruction",
+        "platform": "AtCoder",
+        "url": "https://atcoder.jp/contests/abc218/tasks/abc218_e?lang=en",
+        "contest": "ABC218 E",
+        "focus": "Keeping beneficial negative edges",
+        "in_slides": false
+      }
+    ],
+    "hard": [
+      {
+        "title": "Shichikuji and Power Grid",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/1245/D",
+        "focus": "Virtual source for power stations",
+        "in_slides": false
+      },
+      {
+        "title": "MST + 1",
+        "platform": "AtCoder",
+        "url": "https://atcoder.jp/contests/abc235/tasks/abc235_e?lang=en",
+        "contest": "ABC235 E",
+        "focus": "Testing a candidate edge during Kruskal",
+        "in_slides": false
+      },
+      {
+        "title": "Make It Connected",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/1095/F",
+        "focus": "Reducing a dense set of implicit edges",
+        "in_slides": false
+      }
+    ],
+    "challenging": [
+      {
+        "title": "Minimum spanning tree for each edge",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/609/E",
+        "focus": "Replacing the maximum edge on a tree path",
+        "in_slides": false
+      },
+      {
+        "title": "Edges in MST",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/160/D",
+        "focus": "Classifying edges in equal-weight groups",
+        "in_slides": false
+      },
+      {
+        "title": "MST Query",
+        "platform": "AtCoder",
+        "url": "https://atcoder.jp/contests/abc355/tasks/abc355_f?lang=en",
+        "contest": "ABC355 F",
+        "focus": "Maintaining connectivity at each weight threshold",
+        "in_slides": false
+      }
+    ],
+    "insane": [
+      {
+        "title": "Envy",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/891/C",
+        "focus": "Testing edge subsets with rollback DSU",
+        "in_slides": false
+      },
+      {
+        "title": "Xor-MST",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/888/G",
+        "focus": "Building a minimum XOR spanning tree with a trie",
+        "in_slides": false
+      }
+    ]
+  },
+  "shortest_path": {
+    "easy": [
+      {
+        "title": "Shortest Routes I",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1671",
+        "focus": "Single-source Dijkstra",
+        "in_slides": true
+      },
+      {
+        "title": "Network Delay Time",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/network-delay-time/",
+        "focus": "Finding the latest arrival with Dijkstra and checking reachability",
+        "in_slides": false
+      }
+    ],
+    "medium": [
+      {
+        "title": "Shortest Routes II",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1672",
+        "focus": "All-pairs distances with Floyd-Warshall",
+        "in_slides": true
+      },
+      {
+        "title": "Wizard in Maze",
+        "platform": "AtCoder",
+        "url": "https://atcoder.jp/contests/abc176/tasks/abc176_d?lang=en",
+        "contest": "ABC176 D",
+        "focus": "Zero-cost steps and one-cost warps",
+        "in_slides": false
+      }
+    ],
+    "hard": [
+      {
+        "title": "Flight Discount",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1195",
+        "focus": "Dijkstra with a coupon state",
+        "in_slides": true
+      },
+      {
+        "title": "Cycle Finding",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1197",
+        "focus": "Bellman-Ford and negative cycle recovery",
+        "in_slides": true
+      },
+      {
+        "title": "High Score",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1673",
+        "focus": "Maximizing a score and testing relevant cycles",
+        "in_slides": false
+      },
+      {
+        "title": "Greg and Graph",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/295/B",
+        "focus": "Reverse vertex additions with Floyd-Warshall",
+        "in_slides": false
+      },
+      {
+        "title": "Minimum Cost to Make at Least One Valid Path in a Grid",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/minimum-cost-to-make-at-least-one-valid-path-in-a-grid/",
+        "focus": "0–1 BFS on directed grid edges",
+        "in_slides": false
+      }
+    ],
+    "challenging": [
+      {
+        "title": "Investigation",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1202",
+        "focus": "Counting shortest routes and flight extremes",
+        "in_slides": false
+      },
+      {
+        "title": "Flight Routes",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1196",
+        "focus": "Keeping multiple distances per vertex",
+        "in_slides": false
+      },
+      {
+        "title": "Shortcut",
+        "platform": "USACO",
+        "url": "https://usaco.org/index.php?page=viewproblem2&cpid=899",
+        "contest": "USACO 2019 January Contest, Gold",
+        "focus": "Shortest-path tree and traffic aggregation",
+        "in_slides": false
+      },
+      {
+        "title": "Jzzhu and Cities",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/449/B",
+        "focus": "Removing redundant train routes",
+        "in_slides": false
+      }
+    ],
+    "insane": [
+      {
+        "title": "Minimum Path",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/1473/E",
+        "focus": "Tracking a free edge and a double-cost edge in Dijkstra",
+        "in_slides": false
+      },
+      {
+        "title": "President and Roads",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/567/E",
+        "focus": "Identifying unavoidable shortest-path edges and required weight reductions",
+        "in_slides": false
+      }
+    ]
+  },
+  "tree_algorithms": {
+    "easy": [
+      {
+        "title": "Maximum Depth of Binary Tree",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/maximum-depth-of-binary-tree/",
+        "focus": "Recursive depth",
+        "in_slides": false
+      },
+      {
+        "title": "Subordinates",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1674",
+        "focus": "Subtree sizes",
+        "in_slides": true
+      },
+      {
+        "title": "Diameter of Binary Tree",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/diameter-of-binary-tree/",
+        "focus": "Combining the two longest arms",
+        "in_slides": false
+      }
+    ],
+    "medium": [
+      {
+        "title": "Tree Diameter",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1131",
+        "focus": "Two diameter sweeps",
+        "in_slides": true
+      },
+      {
+        "title": "Unique Color",
+        "platform": "AtCoder",
+        "url": "https://atcoder.jp/contests/abc198/tasks/abc198_e?lang=en",
+        "contest": "ABC198 E",
+        "focus": "Maintaining colors on a DFS path",
+        "in_slides": false
+      },
+      {
+        "title": "Military Problem",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/1006/E",
+        "focus": "Finding the kth vertex in subtree preorder, including the root",
+        "in_slides": false
+      }
+    ],
+    "hard": [
+      {
+        "title": "Subtree Queries",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1137",
+        "focus": "Euler entry order with Fenwick updates",
+        "in_slides": true
+      },
+      {
+        "title": "Tree Distances I",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1132",
+        "focus": "Distances to diameter endpoints",
+        "in_slides": true
+      },
+      {
+        "title": "Tree Matching",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1130",
+        "focus": "Tree matching with two DP states",
+        "in_slides": true
+      },
+      {
+        "title": "Barn Painting",
+        "platform": "USACO",
+        "url": "https://usaco.org/index.php?page=viewproblem2&cpid=766",
+        "contest": "USACO 2017 December Contest, Gold",
+        "focus": "Tree coloring with fixed vertices",
+        "in_slides": false
+      }
+    ],
+    "challenging": [
+      {
+        "title": "Distinct Colors",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1139",
+        "focus": "Merging subtree color sets",
+        "in_slides": false
+      },
+      {
+        "title": "New Year Tree",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/620/E",
+        "focus": "Euler intervals with lazy recoloring",
+        "in_slides": false
+      },
+      {
+        "title": "Propagating tree",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/383/C",
+        "focus": "Alternating signs on subtree updates",
+        "in_slides": false
+      }
+    ],
+    "insane": [
+      {
+        "title": "Tree and Queries",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/375/D",
+        "focus": "Subtree frequency thresholds with offline queries",
+        "in_slides": false
+      },
+      {
+        "title": "Arpa’s letter-marked tree and Mehrdad’s Dokhtar-kosh paths",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/741/D",
+        "focus": "Parity masks and merging subtree information",
+        "in_slides": false
+      }
+    ]
+  },
+  "lca": {
+    "easy": [
+      {
+        "title": "Lowest Common Ancestor of a Binary Tree",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/",
+        "focus": "Recursive ancestor search",
+        "in_slides": false
+      },
+      {
+        "title": "Lowest Common Ancestor",
+        "platform": "Library Checker",
+        "url": "https://judge.yosupo.jp/problem/lca",
+        "focus": "Binary lifting template",
+        "in_slides": false
+      },
+      {
+        "title": "Company Queries I",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1687",
+        "focus": "Kth ancestor jumps",
+        "in_slides": true
+      }
+    ],
+    "medium": [
+      {
+        "title": "Company Queries II",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1688",
+        "focus": "Lowest common ancestor after depth alignment",
+        "in_slides": true
+      },
+      {
+        "title": "Distance Queries",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1135",
+        "focus": "Distance from two depths and an LCA",
+        "in_slides": true
+      }
+    ],
+    "hard": [
+      {
+        "title": "Jump on Tree",
+        "platform": "Library Checker",
+        "url": "https://judge.yosupo.jp/problem/jump_on_tree",
+        "focus": "Kth vertex on a path",
+        "in_slides": false
+      },
+      {
+        "title": "Counting Paths",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1136",
+        "focus": "Path differences accumulated through LCAs",
+        "in_slides": false
+      },
+      {
+        "title": "Query on a tree II",
+        "platform": "SPOJ",
+        "url": "https://www.spoj.com/problems/QTREE2/",
+        "focus": "Weighted distances and kth vertices",
+        "in_slides": false
+      }
+    ],
+    "challenging": [
+      {
+        "title": "A and B and Lecture Rooms",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/519/E",
+        "focus": "Counting equidistant vertices around a path midpoint",
+        "in_slides": false
+      },
+      {
+        "title": "1-Trees and Queries",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/1304/E",
+        "focus": "Path parity with a temporary extra edge",
+        "in_slides": false
+      },
+      {
+        "title": "Duff in the Army",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/587/C",
+        "focus": "Combining bounded lists during jumps",
+        "in_slides": false
+      }
+    ],
+    "insane": [
+      {
+        "title": "Kingdom and its Cities",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/613/D",
+        "focus": "Virtual trees built from LCAs",
+        "in_slides": false
+      },
+      {
+        "title": "The Shortest Statement",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/1051/F",
+        "focus": "Tree distances plus shortest paths from exceptional vertices",
+        "in_slides": false
+      }
+    ]
+  },
+  "hld": {
+    "easy": [
+      {
+        "title": "Subtree Queries",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1137",
+        "focus": "Warm-up for heavy-light decomposition using contiguous subtree intervals",
+        "in_slides": true
+      },
+      {
+        "title": "Path Queries",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1138",
+        "focus": "Warm-up with root-to-vertex sums and point updates",
+        "in_slides": true
+      }
+    ],
+    "medium": [
+      {
+        "title": "Vertex Add Path Sum",
+        "platform": "Library Checker",
+        "url": "https://judge.yosupo.jp/problem/vertex_add_path_sum",
+        "focus": "Splitting paths into chain intervals",
+        "in_slides": false
+      },
+      {
+        "title": "Path Queries II",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/2134",
+        "focus": "Maximum over a path with vertex updates",
+        "in_slides": true
+      },
+      {
+        "title": "Query on a tree",
+        "platform": "SPOJ",
+        "url": "https://www.spoj.com/problems/QTREE/",
+        "focus": "Edge values stored at deeper endpoints",
+        "in_slides": false
+      }
+    ],
+    "hard": [
+      {
+        "title": "Cow Land",
+        "platform": "USACO",
+        "url": "https://usaco.org/index.php?page=viewproblem2&cpid=921",
+        "contest": "USACO 2019 February Contest, Gold",
+        "focus": "Combining XOR across chains after point updates",
+        "in_slides": false
+      },
+      {
+        "title": "Distance Queries on a Tree",
+        "platform": "AtCoder",
+        "url": "https://atcoder.jp/contests/abc294/tasks/abc294_g?lang=en",
+        "contest": "ABC294 G",
+        "focus": "Changing edge weights and path lengths",
+        "in_slides": false
+      },
+      {
+        "title": "Query on a tree again!",
+        "platform": "SPOJ",
+        "url": "https://www.spoj.com/problems/QTREE3/",
+        "focus": "Finding the marked ancestor closest to the root across chains",
+        "in_slides": false
+      }
+    ],
+    "challenging": [
+      {
+        "title": "Vertex Set Path Composite",
+        "platform": "Library Checker",
+        "url": "https://judge.yosupo.jp/problem/vertex_set_path_composite",
+        "focus": "Order-sensitive path aggregation",
+        "in_slides": false
+      },
+      {
+        "title": "Water Tree",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/343/D",
+        "focus": "Subtree assignment and root-path updates",
+        "in_slides": false
+      },
+      {
+        "title": "Can you answer these queries VII",
+        "platform": "SPOJ",
+        "url": "https://www.spoj.com/problems/GSS7/",
+        "focus": "Path assignment and maximum subarray queries",
+        "in_slides": false
+      }
+    ],
+    "insane": [
+      {
+        "title": "Query on a tree VI",
+        "platform": "SPOJ",
+        "url": "https://www.spoj.com/problems/QTREE6/",
+        "focus": "Dynamic monochromatic components across chains",
+        "in_slides": false
+      },
+      {
+        "title": "Tree Queries",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/1254/D",
+        "focus": "Expected path contributions via heavy and light edges",
+        "in_slides": false
+      }
+    ]
+  },
+  "rerooting": {
+    "easy": [
+      {
+        "title": "Tree Diameter",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1131",
+        "focus": "Diameter endpoints as a warm-up",
+        "in_slides": false
+      },
+      {
+        "title": "Minimum Height Trees",
+        "platform": "LeetCode",
+        "url": "https://leetcode.com/problems/minimum-height-trees/",
+        "focus": "Finding roots that minimize the farthest distance",
+        "in_slides": false
+      }
+    ],
+    "medium": [
+      {
+        "title": "Tree Distances I",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1132",
+        "focus": "Best distance inside and outside each subtree",
+        "in_slides": true
+      },
+      {
+        "title": "Tree Distances II",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1133",
+        "focus": "Updating distance sums across one edge",
+        "in_slides": true
+      },
+      {
+        "title": "Distance Sums 2",
+        "platform": "AtCoder",
+        "url": "https://atcoder.jp/contests/abc220/tasks/abc220_f?lang=en",
+        "contest": "ABC220 F",
+        "focus": "All-roots distance sums",
+        "in_slides": false
+      }
+    ],
+    "hard": [
+      {
+        "title": "Choosing Capital for Treeland",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/219/D",
+        "focus": "Updating reversal counts when the root moves",
+        "in_slides": false
+      },
+      {
+        "title": "Tree with Maximum Cost",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/1092/F",
+        "focus": "Weighted distance sums",
+        "in_slides": false
+      },
+      {
+        "title": "Maximum White Subtree",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/1324/F",
+        "focus": "Passing the best connected contribution to each child",
+        "in_slides": false
+      }
+    ],
+    "challenging": [
+      {
+        "title": "Subtree",
+        "platform": "AtCoder",
+        "url": "https://atcoder.jp/contests/dp/tasks/dp_v?lang=en",
+        "contest": "Educational DP Contest V",
+        "focus": "Prefix and suffix products excluding one child",
+        "in_slides": true
+      },
+      {
+        "title": "Expensive Expense",
+        "platform": "AtCoder",
+        "url": "https://atcoder.jp/contests/abc222/tasks/abc222_f?lang=en",
+        "contest": "ABC222 F",
+        "focus": "Weighted farthest destinations with vertex bonuses",
+        "in_slides": false
+      },
+      {
+        "title": "Road Improvement",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/543/D",
+        "focus": "Counting connected choices through each vertex",
+        "in_slides": false
+      }
+    ],
+    "insane": [
+      {
+        "title": "Distributing Integers",
+        "platform": "AtCoder",
+        "url": "https://atcoder.jp/contests/abc160/tasks/abc160_f?lang=en",
+        "contest": "ABC160 F",
+        "focus": "Combining subtree orders with binomial coefficients",
+        "in_slides": false
+      },
+      {
+        "title": "Nearest Leaf",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/1110/F",
+        "focus": "Rerooting distances with range updates and restricted queries",
+        "in_slides": false
+      }
+    ]
+  },
+  "centroid": {
+    "easy": [
+      {
+        "title": "Subordinates",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/1674",
+        "focus": "Warm-up on subtree sizes before finding a centroid",
+        "in_slides": false
+      },
+      {
+        "title": "Finding a Centroid",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/2079",
+        "focus": "Locating a balanced separator",
+        "in_slides": true
+      }
+    ],
+    "medium": [
+      {
+        "title": "Link Cut Centroids",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/1406/C",
+        "focus": "Handling trees with two centroids",
+        "in_slides": false
+      },
+      {
+        "title": "Ciel the Commander",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/321/C",
+        "focus": "Building the centroid decomposition tree",
+        "in_slides": false
+      }
+    ],
+    "hard": [
+      {
+        "title": "Fixed-Length Paths I",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/2080",
+        "focus": "Counting paths of one exact length",
+        "in_slides": true
+      },
+      {
+        "title": "Distance in Tree",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/161/D",
+        "focus": "Counting distance-k pairs by merging depth counts at a centroid",
+        "in_slides": false
+      }
+    ],
+    "challenging": [
+      {
+        "title": "Fixed-Length Paths II",
+        "platform": "CSES",
+        "url": "https://cses.fi/problemset/task/2081",
+        "focus": "Counting paths in a distance interval",
+        "in_slides": false
+      },
+      {
+        "title": "Query on a tree V",
+        "platform": "SPOJ",
+        "url": "https://www.spoj.com/problems/QTREE5/",
+        "focus": "Nearest white vertex with color toggles and centroid multisets",
+        "in_slides": false
+      },
+      {
+        "title": "Race",
+        "platform": "QOJ",
+        "url": "https://qoj.ac/problem/2002",
+        "contest": "IOI 2011",
+        "focus": "Minimum edge count at an exact weighted distance",
+        "in_slides": false
+      },
+      {
+        "title": "Sum of Tree Distance",
+        "platform": "AtCoder",
+        "url": "https://atcoder.jp/contests/abc359/tasks/abc359_g?lang=en",
+        "contest": "ABC359 G",
+        "focus": "Summing equal-color pair distances across centroid branches",
+        "in_slides": false
+      },
+      {
+        "title": "Xenia and Tree",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/342/E",
+        "focus": "Nearest red vertex via centroid ancestors as vertices turn red",
+        "in_slides": false
+      }
+    ],
+    "insane": [
+      {
+        "title": "Digit Tree",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/715/C",
+        "focus": "Counting directed paths by modular digit values",
+        "in_slides": false
+      },
+      {
+        "title": "Palindromes in a Tree",
+        "platform": "Codeforces",
+        "url": "https://codeforces.com/problemset/problem/914/E",
+        "focus": "Counting paths by character parity through each vertex",
+        "in_slides": false
+      },
+      {
+        "title": "Frequency Table of Tree Distance",
+        "platform": "Library Checker",
+        "url": "https://judge.yosupo.jp/problem/frequency_table_of_tree_distance",
+        "focus": "Combining depth histograms by convolution",
+        "in_slides": false
+      }
+    ]
+  }
+}
