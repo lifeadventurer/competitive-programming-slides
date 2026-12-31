@@ -10,7 +10,10 @@ techniques.
 
 [Browse the problem set](https://lifeadventurer.github.io/competitive-programming-slides/) or view the [catalog](practice.json).
 Filter by topic, difficulty, platform, and whether a problem appears in the slides.
-Shared links include your filters. Solved problems stay in your browser.
+Select **Hide solved problems** to skip completed problems in the list,
+copied links, and random picks. Your progress and this preference stay in
+your browser. Shared links include only the search and other filters.
+Reset clears the filters without erasing progress.
 
 To preview locally, run `python3 -m http.server 8000` in this directory and open
 `http://localhost:8000/`.

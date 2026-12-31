@@ -24,6 +24,58 @@ test("practice site", async (t) => {
     return page;
   }
 
+  await t.test("hide solved is local, persistent and applies to every action", async () => {
+    const context = await browser.newContext({ viewport: { width: 375, height: 800 } });
+    const page = await load(context, ["Alpha", "Beta"]);
+    const hide = page.getByLabel("Hide solved problems");
+    assert.equal(await hide.isChecked(), false);
+    await page.locator("article input").first().check();
+    await page.getByText("1 / 2 solved").waitFor();
+    await hide.check();
+    await page.getByText("1 problem", { exact: true }).waitFor();
+    await page.reload();
+    await page.waitForSelector("article");
+    assert.ok(await hide.isChecked());
+    assert.equal(await page.locator("article").count(), 1);
+    assert.ok(await page.getByText("1 / 2 solved").isVisible());
+    const calls = await page.evaluate(() => {
+      const actions = [];
+      window.open = (url) => actions.push(url);
+      Object.defineProperty(navigator, "clipboard", {
+        value: { writeText: async (text) => actions.push(text) },
+      });
+      for (const id of ["copy", "random", "share"]) document.getElementById(id).click();
+      return actions;
+    });
+    assert.deepEqual(calls, ["https://example.org/Beta", "https://example.org/Beta", site]);
+    await page.locator("article input").check();
+    await page.getByText("2 / 2 solved").waitFor();
+    assert.equal(await page.locator("article").count(), 0);
+    assert.ok(await page.isDisabled("#copy"));
+    assert.ok(await page.isDisabled("#random"));
+    await page.click('button[type="reset"]');
+    await page.waitForSelector("article");
+    assert.equal(await hide.isChecked(), false);
+    await page.reload();
+    await page.waitForSelector("article");
+    assert.equal(await page.locator("article input:checked").count(), 2);
+    await context.close();
+  });
+
+  await t.test("hidden results follow progress in another tab", async () => {
+    const context = await browser.newContext();
+    const a = await load(context, ["Alpha", "Beta"]);
+    const b = await load(context, ["Alpha", "Beta"]);
+    await a.check("#hide-solved");
+    await b.waitForSelector("#hide-solved:checked");
+    await b.locator("article input").first().check();
+    await a.getByText("1 problem", { exact: true }).waitFor();
+    assert.equal(await a.locator("article input").inputValue(), "https://example.org/Beta");
+    await b.uncheck("#hide-solved");
+    await a.getByText("2 problems").waitFor();
+    await context.close();
+  });
+
   await t.test("search survives a delayed catalog and reload", async () => {
     const context = await browser.newContext();
     const page = await context.newPage();

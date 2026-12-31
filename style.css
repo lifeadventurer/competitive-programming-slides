@@ -146,6 +146,11 @@ form button {
   padding: 0;
   color: var(--secondary);
 }
+label.hide-solved {
+  margin: 0;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--rule);
+}
 details {
   padding: 14px 0;
   border-bottom: 1px solid var(--rule);

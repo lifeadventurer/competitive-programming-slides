@@ -43,6 +43,30 @@ function start(catalog) {
   );
   const urls = new Set(rows.map((p) => p.url));
   const storageKey = "practice.solved";
+  const hideSolved = $("#hide-solved");
+  const hideKey = "practice.hideSolved";
+
+  function readPreference() {
+    try {
+      hideSolved.checked = localStorage.getItem(hideKey) === "true";
+    } catch {
+      // Keep the in-memory selection when browser storage is blocked.
+    }
+  }
+
+  function savePreference() {
+    try {
+      if (hideSolved.checked) localStorage.setItem(hideKey, "true");
+      else localStorage.removeItem(hideKey);
+    } catch {
+      $("#storage-warning").textContent ||=
+        "Your filter preference may not persist after reload.";
+    }
+  }
+  readPreference();
+  hideSolved.disabled = false;
+  hideSolved.onchange = savePreference;
+
   let solved = new Set();
   let sessionOnly = false;
 
@@ -83,6 +107,10 @@ function start(catalog) {
   }
 
   window.addEventListener("storage", (event) => {
+    if (event.key === hideKey || event.key === null) {
+      readPreference();
+      render();
+    }
     if (event.key === storageKey || event.key === null) {
       readProgress();
       progress();
@@ -113,8 +141,12 @@ function start(catalog) {
   let matches;
   let searchTimer;
   function progress() {
-    for (const box of document.querySelectorAll("#results input")) {
-      box.checked = solved.has(box.value);
+    if (!matches || hideSolved.checked) {
+      render();
+    } else {
+      for (const box of document.querySelectorAll("#results input")) {
+        box.checked = solved.has(box.value);
+      }
     }
     const count = [...urls].filter((url) => solved.has(url)).length;
     $("#progress").textContent = count + " / " + urls.size + " solved";
@@ -133,6 +165,7 @@ function start(catalog) {
     const active = fields.filter((f) => filters.has(f));
     matches = new Map();
     for (const p of rows) {
+      if (hideSolved.checked && solved.has(p.url)) continue;
       if (!active.every((f) => filters.getAll(f).includes(p[f]))) continue;
       if (
         ![p.title, p.focus, nameOf(p.topic)].join(" ").toLowerCase().includes(q)
@@ -228,11 +261,12 @@ function start(catalog) {
   };
   form.onreset = () => {
     search.value = "";
+    hideSolved.checked = false;
+    savePreference();
     clearTimeout(searchTimer);
     searchTimer = setTimeout(render);
   };
   progress();
-  render();
   $("#share").disabled = false;
   $('button[type="reset"]').disabled = false;
 }
